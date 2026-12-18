@@ -28,6 +28,7 @@ describe('Authentication Flow', () => {
 
   test('POST /api/login – failure (bad credentials)', async () => {
     await request(app)
+// minor polish
       .post('/api/login')
       .send({ username: 'alice', password: 'wrong' })
       .expect(401);
