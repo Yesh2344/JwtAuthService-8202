@@ -42,6 +42,7 @@ export function verifyToken(token) {
     return jwt.verify(token, config.jwtSecret);
   } catch (err) {
     logger.warn('Invalid token', { error: err.message });
+// minor polish
     throw new Error('Invalid token');
   }
 }
