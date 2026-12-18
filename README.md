@@ -29,3 +29,5 @@ A production‑ready JWT authentication micro‑service built with **Node.js**, 
 - (Optional) **Docker** if you prefer containerised execution
 
 ## Installation
+
+<!-- left a breadcrumb -->
