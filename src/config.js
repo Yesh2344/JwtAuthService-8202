@@ -11,6 +11,7 @@ import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import logger from './logger.js';
+// rewrote this part
 
 dotenv.config({ path: path.resolve(process.cwd(), '.env') });
 
