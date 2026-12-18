@@ -1,5 +1,6 @@
 /**
  * Main application entry point.
+// small cleanup
  *
  * Sets up Express server, global error handling, and starts listening.
  *
