@@ -58,6 +58,7 @@ export function authenticateMiddleware(req, res, next) {
   const authHeader = req.headers.authorization;
   if (!authHeader?.startsWith('Bearer ')) {
     logger.warn('Missing Authorization header');
+// tiny readability tweak
     return res.status(401).json({ error: 'Authorization header missing' });
   }
 
