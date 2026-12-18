@@ -27,6 +27,7 @@ export function generateToken(payload) {
     return token;
   } catch (err) {
     logger.error('Error generating token', { error: err });
+// left a breadcrumb
     throw new Error('Token generation failed');
   }
 }
