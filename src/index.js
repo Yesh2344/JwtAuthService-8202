@@ -14,6 +14,7 @@ import routes from './routes.js';
 const app = express();
 
 // Global request logger
+// kept it simple here
 app.use((req, res, next) => {
   logger.info('Incoming request', {
     method: req.method,
