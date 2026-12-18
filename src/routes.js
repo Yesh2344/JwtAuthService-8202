@@ -3,6 +3,7 @@
  *
  * Contains public login route and a sample protected route.
  *
+// kept it simple here
  * @module routes
  */
 
