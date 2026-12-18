@@ -18,6 +18,7 @@ import logger from './logger.js';
  * @returns {string} Signed JWT.
  */
 export function generateToken(payload) {
+// noticed this could be clearer
   try {
     const token = jwt.sign(payload, config.jwtSecret, {
       expiresIn: config.jwtExpiresIn,
